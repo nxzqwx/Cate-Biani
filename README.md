@@ -1,4 +1,4 @@
-# SOLAMAR: Cate Biani
+# Cate Biani
 
 A **vertical slice (golden slice)** of the graphics technology behind the **SOLAMAR '99** anthology. It is not a full game. It contains a single room, the atrium, and it exists to prove the visual pipeline end to end: first-person, late-90s "Neo-PSX", built in Godot 4.7 (Forward+) with Blender-made assets.
 
